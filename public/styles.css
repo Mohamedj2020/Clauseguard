@@ -1,0 +1,174 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #f4f6fb;
+  color: #1a1f36;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #f8f9ff 0%, #eef2ff 100%);
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.panel {
+  width: min(960px, 100%);
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(44, 62, 80, 0.12);
+  padding: 24px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.subtitle {
+  color: #4a5170;
+  margin-top: 8px;
+}
+
+.controls,
+.result-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.controls {
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  margin-top: 18px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.92rem;
+  color: #28304f;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  border-radius: 10px;
+  border: 1px solid #d7dcf1;
+  padding: 10px;
+}
+
+textarea {
+  min-height: 170px;
+  resize: vertical;
+}
+
+.upload-input {
+  margin-top: 12px;
+}
+
+button {
+  background: #4a6cf7;
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.helper {
+  margin-top: 10px;
+  color: #5f678a;
+  font-size: 0.88rem;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #fff;
+  display: inline-block;
+  animation: spin 1s linear infinite;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.results {
+  margin-top: 24px;
+}
+
+.result-grid {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.card {
+  border: 1px solid #e3e7f8;
+  border-radius: 12px;
+  padding: 14px;
+  background: #fbfcff;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.risk-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 95px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.risk-safe {
+  background: #22a65b;
+}
+
+.risk-caution {
+  background: #d39a0d;
+}
+
+.risk-high {
+  background: #cc3345;
+}
+
+.disclaimer {
+  margin-top: 16px;
+  padding: 10px 12px;
+  border-left: 4px solid #cc3345;
+  background: #fff2f4;
+  color: #7a2434;
+  font-size: 0.9rem;
+}
+
+.error {
+  margin-top: 10px;
+  color: #b12035;
+  font-weight: 600;
+}
